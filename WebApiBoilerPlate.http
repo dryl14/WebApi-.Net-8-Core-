@@ -1,0 +1,6 @@
+@WebApiBoilerPlate_HostAddress = http://localhost:5177
+
+GET {{WebApiBoilerPlate_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
